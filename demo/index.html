@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Vora Egyptian street food menu and online ordering." />
+  <meta name="theme-color" content="#EFF4F2" />
+  <title>Vora — منيو وطلبات</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;family=Tajawal:wght@400;500;700&amp;display=swap"
+    rel="stylesheet" />
+
+  <!-- Presentation: all styling lives in styles.css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <p style="margin:0;padding:6px 12px;text-align:center;font-size:.85rem;background:#fff3cd;color:#5c4400">نسخة تجريبية: الطلب بيتبعت على واتساب بس ومش بيتخزن في الداتابيز · Demo version: orders go to WhatsApp only and are not saved</p>
+  <a class="skip-link" href="#menu">تخطي إلى المنيو</a>
+
+  <!-- Restaurant name, hours and search box (filled by script.js) -->
+  <header id="top"></header>
+
+  <!-- Category chips (filled by script.js) -->
+  <nav class="bar" id="bar" aria-label="Menu categories"></nav>
+
+  <!-- Menu items. script.js loads them from api/menu.php -->
+  <main class="wrap" id="menu" tabindex="-1"></main>
+
+  <!-- Bottom bar with the "View order" button -->
+  <div class="cartbar" id="cartbar"></div>
+
+  <!-- Item sheet and cart dialog -->
+  <div class="layer" id="layer" hidden="hidden"></div>
+
+  <noscript>This site needs JavaScript to show the menu and take orders.</noscript>
+
+  <!-- Behavior: all JavaScript lives in script.js -->
+  <script src="script.js" defer="defer"></script>
+</body>
+
+</html>
